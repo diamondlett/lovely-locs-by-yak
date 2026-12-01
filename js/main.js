@@ -5,8 +5,11 @@
   "use strict";
 
   /* ---------- Booking config ---------- */
-  const STYLIST_PHONE = "+14632316548";          // Ya Ya — (463) 231-6548
-  const PHONE_DISPLAY = "(463) 231-6548";
+  // Phone number comes from src/content/contact.json (rendered into #site-data at build time).
+  let siteData = {};
+  try { siteData = JSON.parse(document.getElementById("site-data")?.textContent || "{}"); } catch {}
+  const STYLIST_PHONE = siteData.phone || "+14632316548";
+  const PHONE_DISPLAY = siteData.phoneDisplay || "(463) 231-6548";
 
   const buildMessage = (service = "") =>
     "Hi Ya Ya! I'm interested in booking an appointment with Lovely Locs by YaK!\n\n" +

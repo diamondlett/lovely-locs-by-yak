@@ -457,6 +457,13 @@ body.is-loaded .badge-ring { opacity: 1; }
 .g-9  { grid-column: 1 / 5;  grid-row: 14 / 20; }
 .g-10 { grid-column: 5 / 9;  grid-row: 15 / 21; }
 .g-cta { grid-column: 9 / 13; grid-row: 16 / 20; }
+/* When the gallery has more or fewer than 9 photos, tiles flow in a simple 3-column rhythm instead. */
+.g-grid--flow { grid-template-columns: repeat(3, 1fr); grid-auto-rows: auto; grid-auto-flow: row dense; }
+.g-grid--flow > * { grid-column: auto; grid-row: auto; }
+.g-grid--flow .g-item { aspect-ratio: 3 / 4; }
+.g-grid--flow .g-item:nth-of-type(5n + 1) { grid-row: span 2; aspect-ratio: auto; }
+.g-grid--flow .g-quote { padding: 20px 10px; }
+.g-grid--flow .g-cta { min-height: 240px; }
 .g-1 img { object-position: 50% 30%; }
 .g-5 img { object-position: 50% 30%; }
 
