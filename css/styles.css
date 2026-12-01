@@ -398,6 +398,23 @@ body.is-loaded .badge-ring { opacity: 1; }
 .svc__num { font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; color: var(--rose); font-weight: 500; padding-top: 14px; }
 .svc__price { font-family: var(--f-display); font-weight: 300; font-size: clamp(4.4rem, 8vw, 7rem); line-height: .85; background: var(--rose-gold); -webkit-background-clip: text; background-clip: text; color: transparent; font-variant-numeric: tabular-nums; }
 .svc__price sup { font-size: .38em; vertical-align: top; position: relative; top: .25em; margin-right: 4px; }
+/* Seasonal sale (only shown while a sale is switched on in the editor) */
+.svc__price--sale { display: inline-flex; align-items: flex-start; }
+.svc__was { font-size: .3em; font-weight: 400; color: rgba(247, 240, 234, .55); -webkit-text-fill-color: rgba(247, 240, 234, .55); text-decoration-thickness: 1px; margin: .35em .35em 0 0; letter-spacing: 0; }
+.svc__badge { display: block; width: max-content; margin-top: 10px; padding: 5px 12px; border-radius: 999px; font-style: normal; font-size: .62rem; letter-spacing: .2em; text-transform: uppercase; color: var(--espresso); background: var(--rose-gold); background-size: 200% 100%; animation: shimmer 6s linear infinite; }
+.sale-banner { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 14px; margin-top: 26px; padding: 12px 24px; border-radius: 999px; background: var(--rose-gold); background-size: 200% 100%; animation: shimmer 8s linear infinite; color: var(--espresso); }
+.sale-banner__name { font-family: var(--f-display); font-style: italic; font-size: 1.35rem; line-height: 1; }
+.sale-banner__msg { font-size: .85rem; font-weight: 500; letter-spacing: .04em; }
+.sale-ribbon { display: inline-flex; align-items: center; gap: 10px; max-width: 100%; margin-bottom: 22px; padding: 9px 18px; border-radius: 999px; background: var(--burgundy); color: var(--cream); font-size: .82rem; box-shadow: 0 12px 30px -16px rgba(92, 31, 43, .7); transition: transform .4s var(--ease), background .3s; }
+.sale-ribbon:hover { transform: translateY(-2px); background: var(--espresso); }
+.sale-ribbon b { font-weight: 500; letter-spacing: .14em; text-transform: uppercase; font-size: .74rem; white-space: nowrap; }
+.sale-ribbon__spark { color: var(--blush-2); }
+.sale-ribbon__msg { color: rgba(247, 240, 234, .82); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.sale-ribbon__go { color: var(--rose); }
+.chip span s { color: var(--muted); font-size: .85em; }
+.chip input:checked + span s { color: rgba(247, 240, 234, .6); }
+@media (max-width: 560px) { .sale-ribbon { font-size: .78rem; padding: 8px 14px; } .sale-banner { border-radius: 22px; } }
+
 .svc__name { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.3rem, 4vw, 3.4rem); line-height: 1; margin-top: 26px; }
 .svc__name em { color: var(--rose); font-weight: 300; }
 .svc__kicker { font-family: var(--f-display); font-style: italic; font-size: 1.2rem; color: var(--blush-2); margin-top: 8px; }
